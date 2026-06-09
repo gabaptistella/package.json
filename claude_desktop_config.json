@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "capcut-mcp-server": {
+      "command": "npx",
+      "args": ["-y", "capcut-mcp-server"],
+      "env": {}
+    }
+  }
+}
