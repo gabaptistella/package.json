@@ -1,9 +1,11 @@
 {
   "mcpServers": {
-    "capcut-mcp-server": {
-      "command": "npx",
-      "args": ["-y", "capcut-mcp-server"],
-      "env": {}
+    "capcut": {
+      "command": "node",
+      "args": ["/CAMINHO/ABSOLUTO/capcut-mcp-server/dist/index.js"],
+      "env": {
+        "CAPCUT_API_URL": "http://localhost:9001"
+      }
     }
   }
 }
